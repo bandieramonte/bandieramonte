@@ -7,7 +7,7 @@ Senior Software Engineer with 15+ years of experience building and modernizing f
 🤖 **[Autónomo al día](https://github.com/bandieramonte/autonomo-al-dia)** · AI-assisted tax app for Spain's self-employed (in development)  
 I own it end to end, from product brief and roadmap to architecture and code. An AI pipeline reads invoices, receipts, scans and e-invoices; an innovative AI model setup assesses each document; and a deterministic tax engine produces the legal books and quarterly returns.
 
-- **AI engineering:** Anthropic Claude and OpenAI APIs, multimodal extraction with structured outputs, prompt caching, evaluation datasets, per-user AI cost controls, human-in-the-loop review
+- **AI engineering:** Multimodal extraction with structured outputs, prompt caching, evaluation datasets, per-user AI cost controls
 - **Agentic coding:** built with Claude Code run as a coordinated team of agents (parallel sessions, sub-agents, isolated worktrees, MCP tools) under a written operating manual; 700+ commits and 2,200+ automated tests since October 2026
 - **Stack:** Next.js, React, TypeScript, ASP.NET Core (C#), PostgreSQL (Supabase), OpenAPI, background jobs, Tesseract OCR
 
