@@ -8,7 +8,7 @@ Senior Software Engineer with 15+ years of experience building and modernizing f
 I own it end to end, from product brief and roadmap to architecture and code. An AI pipeline reads invoices, receipts, scans and e-invoices; an innovative AI model setup assesses each document; and a deterministic tax engine produces the legal books and quarterly returns.
 
 - **AI engineering:** Multimodal extraction with structured outputs, prompt caching, evaluation datasets, per-user AI cost controls
-- **Agentic coding:** built with Claude Code run as a coordinated team of agents (parallel sessions, sub-agents, isolated worktrees, MCP tools) under a written operating manual; 700+ commits and 2,200+ automated tests since October 2026
+- **Agentic coding:** built with AI coding agents run as a coordinated team (parallel sessions, sub-agents, isolated worktrees, MCP tools) under a written operating manual; 700+ commits and 2,200+ automated tests since October 2026
 - **Stack:** Next.js, React, TypeScript, ASP.NET Core (C#), PostgreSQL (Supabase), OpenAPI, background jobs, Tesseract OCR
 
 📱 **[108 Again](https://github.com/bandieramonte/108-Again)**  
@@ -17,7 +17,7 @@ A production mobile application built with **React Native, TypeScript, Expo, SQL
 ### Professional focus
 
 - AI-powered products: LLM integration, document extraction and evaluation
-- Agentic coding workflows with Claude Code
+- Agentic coding workflows with AI coding agents
 - React, TypeScript, JavaScript and React Native
 - Full-stack product development
 - APIs and integration-heavy systems
